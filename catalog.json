@@ -5,7 +5,7 @@
     "mods": {
         "accent-color-sync": {
             "details": {
-                "defaultSorting": 8344,
+                "defaultSorting": 8328,
                 "published": 1721392103000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -13,12 +13,12 @@
                     1,
                     0,
                     0,
-                    5
+                    6
                 ],
-                "ratingUsers": 7,
-                "trendingSorting": -0.4754605908046937,
+                "ratingUsers": 8,
+                "trendingSorting": -0.26126742492081195,
                 "updated": 1727855397000,
-                "users": 1043
+                "users": 1041
             },
             "metadata": {
                 "architecture": [
@@ -38,20 +38,20 @@
         },
         "acrylic-effect-radius-changer": {
             "details": {
-                "defaultSorting": 2877,
+                "defaultSorting": 2905,
                 "published": 1694438292000,
                 "rating": 7,
                 "ratingBreakdown": [
-                    4,
+                    3,
                     0,
                     0,
                     1,
-                    5
+                    6
                 ],
                 "ratingUsers": 10,
-                "trendingSorting": -0.6329574541959125,
+                "trendingSorting": -0.38415849828077725,
                 "updated": 1694674676000,
-                "users": 411
+                "users": 415
             },
             "metadata": {
                 "architecture": [
@@ -69,7 +69,7 @@
         },
         "aerexplorer": {
             "details": {
-                "defaultSorting": 35442,
+                "defaultSorting": 35361,
                 "published": 1713177639000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -77,12 +77,12 @@
                     1,
                     7,
                     6,
-                    58
+                    57
                 ],
-                "ratingUsers": 81,
-                "trendingSorting": -0.06556308823215658,
+                "ratingUsers": 80,
+                "trendingSorting": -0.20930838893016226,
                 "updated": 1724604763000,
-                "users": 3938
+                "users": 3929
             },
             "metadata": {
                 "author": "aubymori",
@@ -98,7 +98,7 @@
         },
         "aero-flyout-fix": {
             "details": {
-                "defaultSorting": 25866,
+                "defaultSorting": 25875,
                 "published": 1702982459000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -109,9 +109,9 @@
                     14
                 ],
                 "ratingUsers": 18,
-                "trendingSorting": -0.7097602776504839,
+                "trendingSorting": -0.6726059204994975,
                 "updated": 1724502505000,
-                "users": 2874
+                "users": 2875
             },
             "metadata": {
                 "architecture": [
@@ -131,7 +131,7 @@
         },
         "aero-tray": {
             "details": {
-                "defaultSorting": 18600,
+                "defaultSorting": 18568,
                 "published": 1702929559000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -142,9 +142,9 @@
                     12
                 ],
                 "ratingUsers": 18,
-                "trendingSorting": -0.4173039875352768,
+                "trendingSorting": -0.0689812495204869,
                 "updated": 1718988570000,
-                "users": 2325
+                "users": 2321
             },
             "metadata": {
                 "architecture": [
@@ -163,20 +163,20 @@
         },
         "basic-themer": {
             "details": {
-                "defaultSorting": 10296,
+                "defaultSorting": 10179,
                 "published": 1719423839000,
                 "rating": 9,
                 "ratingBreakdown": [
-                    1,
+                    2,
                     1,
                     2,
                     3,
-                    18
+                    17
                 ],
                 "ratingUsers": 25,
-                "trendingSorting": -0.4019699675739941,
+                "trendingSorting": -0.812385863245797,
                 "updated": 1720265128000,
-                "users": 1144
+                "users": 1131
             },
             "metadata": {
                 "architecture": [
@@ -226,7 +226,7 @@
         },
         "center-titlebar": {
             "details": {
-                "defaultSorting": 5748,
+                "defaultSorting": 5796,
                 "published": 1693684488000,
                 "rating": 6,
                 "ratingBreakdown": [
@@ -237,9 +237,9 @@
                     7
                 ],
                 "ratingUsers": 16,
-                "trendingSorting": -0.6178626662613538,
+                "trendingSorting": -0.09207036718422641,
                 "updated": 1693684488000,
-                "users": 958
+                "users": 966
             },
             "metadata": {
                 "author": "rounk-ctrl",
@@ -254,7 +254,7 @@
         },
         "change-explorer-default-location": {
             "details": {
-                "defaultSorting": 7240,
+                "defaultSorting": 7220,
                 "published": 1718734451000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -265,9 +265,9 @@
                     22
                 ],
                 "ratingUsers": 23,
-                "trendingSorting": -0.7507907842441114,
+                "trendingSorting": -0.7674439240369871,
                 "updated": 1718734451000,
-                "users": 724
+                "users": 722
             },
             "metadata": {
                 "architecture": [
@@ -286,7 +286,7 @@
         },
         "chrome-ui-tweaks": {
             "details": {
-                "defaultSorting": 54882,
+                "defaultSorting": 55107,
                 "published": 1714820259000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -297,9 +297,9 @@
                     20
                 ],
                 "ratingUsers": 25,
-                "trendingSorting": 0.07753326860372635,
+                "trendingSorting": 0.25418808897147205,
                 "updated": 1714820259000,
-                "users": 6098
+                "users": 6123
             },
             "metadata": {
                 "architecture": [
@@ -317,20 +317,20 @@
         },
         "chrome-wheel-scroll-tabs": {
             "details": {
-                "defaultSorting": 318840,
+                "defaultSorting": 320050,
                 "published": 1646604429000,
                 "rating": 10,
                 "ratingBreakdown": [
                     10,
                     6,
                     4,
-                    34,
-                    348
+                    33,
+                    351
                 ],
-                "ratingUsers": 402,
-                "trendingSorting": -0.6584807603392488,
+                "ratingUsers": 404,
+                "trendingSorting": -0.5236934000819609,
                 "updated": 1672509589000,
-                "users": 31884
+                "users": 32005
             },
             "featured": true,
             "metadata": {
@@ -352,7 +352,7 @@
         },
         "classic-browser-fix": {
             "details": {
-                "defaultSorting": 2160,
+                "defaultSorting": 2180,
                 "published": 1706897392000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -360,12 +360,12 @@
                     0,
                     0,
                     0,
-                    1
+                    2
                 ],
-                "ratingUsers": 1,
-                "trendingSorting": -0.24358008441018014,
+                "ratingUsers": 2,
+                "trendingSorting": -0.2520891849808923,
                 "updated": 1720265506000,
-                "users": 216
+                "users": 218
             },
             "metadata": {
                 "author": "Anixx",
@@ -386,7 +386,7 @@
         },
         "classic-clock-button-behavior": {
             "details": {
-                "defaultSorting": 515,
+                "defaultSorting": 520,
                 "published": 1725724030000,
                 "rating": 5,
                 "ratingBreakdown": [
@@ -397,9 +397,9 @@
                     1
                 ],
                 "ratingUsers": 3,
-                "trendingSorting": -0.4265261375804545,
+                "trendingSorting": -0.15382037398159998,
                 "updated": 1725724030000,
-                "users": 103
+                "users": 104
             },
             "metadata": {
                 "architecture": [
@@ -417,7 +417,7 @@
         },
         "classic-conhost": {
             "details": {
-                "defaultSorting": 2200,
+                "defaultSorting": 2210,
                 "published": 1697883443000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -428,9 +428,9 @@
                     2
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -1.165989232880381,
+                "trendingSorting": -0.9608218667833145,
                 "updated": 1723931998000,
-                "users": 220
+                "users": 221
             },
             "metadata": {
                 "author": "aubymori",
@@ -447,7 +447,7 @@
         },
         "classic-desktop-icons": {
             "details": {
-                "defaultSorting": 15504,
+                "defaultSorting": 15488,
                 "published": 1694937060000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -458,9 +458,9 @@
                     14
                 ],
                 "ratingUsers": 23,
-                "trendingSorting": -0.5616418409414431,
+                "trendingSorting": -0.7185304726563582,
                 "updated": 1719771477000,
-                "users": 1938
+                "users": 1936
             },
             "metadata": {
                 "architecture": [
@@ -479,7 +479,7 @@
         },
         "classic-explorer-treeview": {
             "details": {
-                "defaultSorting": 8316,
+                "defaultSorting": 8271,
                 "published": 1708354597000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -490,9 +490,9 @@
                     13
                 ],
                 "ratingUsers": 15,
-                "trendingSorting": -0.7392535784998708,
+                "trendingSorting": -0.8498714482953279,
                 "updated": 1728230545000,
-                "users": 924
+                "users": 919
             },
             "metadata": {
                 "architecture": [
@@ -511,7 +511,7 @@
         },
         "classic-file-picker-dialog": {
             "details": {
-                "defaultSorting": 7569,
+                "defaultSorting": 7470,
                 "published": 1709574778000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -522,9 +522,9 @@
                     9
                 ],
                 "ratingUsers": 11,
-                "trendingSorting": 0.195310387993534,
+                "trendingSorting": -0.5037571261732444,
                 "updated": 1722767007000,
-                "users": 841
+                "users": 830
             },
             "metadata": {
                 "author": "Anixx",
@@ -539,7 +539,7 @@
         },
         "classic-list-group-fix": {
             "details": {
-                "defaultSorting": 816,
+                "defaultSorting": 804,
                 "published": 1710657910000,
                 "rating": 6,
                 "ratingBreakdown": [
@@ -550,9 +550,9 @@
                     1
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.4828015859098022,
+                "trendingSorting": -0.5531647214618213,
                 "updated": 1710657910000,
-                "users": 136
+                "users": 134
             },
             "metadata": {
                 "author": "aubymori",
@@ -568,7 +568,7 @@
         },
         "classic-maximized-windows-fix": {
             "details": {
-                "defaultSorting": 548,
+                "defaultSorting": 560,
                 "published": 1694245393000,
                 "rating": 4,
                 "ratingBreakdown": [
@@ -579,9 +579,9 @@
                     0
                 ],
                 "ratingUsers": 1,
-                "trendingSorting": -0.22609116949614574,
+                "trendingSorting": 0.22368854664611731,
                 "updated": 1703577817000,
-                "users": 137
+                "users": 140
             },
             "metadata": {
                 "author": "ephemeralViolette",
@@ -609,7 +609,7 @@
         },
         "classic-menus": {
             "details": {
-                "defaultSorting": 12550,
+                "defaultSorting": 12570,
                 "published": 1699156598000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -617,12 +617,12 @@
                     0,
                     0,
                     0,
-                    12
+                    11
                 ],
-                "ratingUsers": 12,
-                "trendingSorting": -0.12123311377746737,
+                "ratingUsers": 11,
+                "trendingSorting": -0.03584111045143634,
                 "updated": 1726951327000,
-                "users": 1255
+                "users": 1257
             },
             "metadata": {
                 "author": "aubymori",
@@ -638,7 +638,7 @@
         },
         "classic-taskbar-background-fix": {
             "details": {
-                "defaultSorting": 1470,
+                "defaultSorting": 1540,
                 "published": 1723893068000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -649,9 +649,9 @@
                     2
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.7268700196805699,
+                "trendingSorting": -0.04779009042365283,
                 "updated": 1725517602000,
-                "users": 147
+                "users": 154
             },
             "metadata": {
                 "author": "Roland Pihlakas",
@@ -668,7 +668,7 @@
         },
         "classic-taskbar-buttons-lite": {
             "details": {
-                "defaultSorting": 1624,
+                "defaultSorting": 1616,
                 "published": 1708239757000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -679,9 +679,9 @@
                     2
                 ],
                 "ratingUsers": 3,
-                "trendingSorting": -0.8032410216817524,
+                "trendingSorting": -0.7004693992387893,
                 "updated": 1723930010000,
-                "users": 203
+                "users": 202
             },
             "metadata": {
                 "author": "Anixx",
@@ -697,7 +697,7 @@
         },
         "classic-taskbar-buttons-lite-vs-without-spacing": {
             "details": {
-                "defaultSorting": 352,
+                "defaultSorting": 356,
                 "published": 1712417550000,
                 "rating": 2,
                 "ratingBreakdown": [
@@ -708,9 +708,9 @@
                     0
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.9384851709340375,
+                "trendingSorting": -0.538134042250269,
                 "updated": 1712417550000,
-                "users": 176
+                "users": 178
             },
             "metadata": {
                 "author": "OrthodoxWin32",
@@ -726,7 +726,7 @@
         },
         "classic-taskbar-context-menu": {
             "details": {
-                "defaultSorting": 3256,
+                "defaultSorting": 3216,
                 "published": 1676627538000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -737,9 +737,9 @@
                     6
                 ],
                 "ratingUsers": 9,
-                "trendingSorting": -0.23896977678839054,
+                "trendingSorting": -0.24954844078059776,
                 "updated": 1677657525000,
-                "users": 407
+                "users": 402
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -755,7 +755,7 @@
         },
         "classic-taskdlg-fix": {
             "details": {
-                "defaultSorting": 2970,
+                "defaultSorting": 3030,
                 "published": 1699388969000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -766,9 +766,9 @@
                     2
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.6563684434801053,
+                "trendingSorting": -0.1727411458045829,
                 "updated": 1699388969000,
-                "users": 297
+                "users": 303
             },
             "metadata": {
                 "author": "aubymori",
@@ -783,7 +783,7 @@
         },
         "classic-theme-enable": {
             "details": {
-                "defaultSorting": 2304,
+                "defaultSorting": 2368,
                 "published": 1706702888000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -794,9 +794,9 @@
                     10
                 ],
                 "ratingUsers": 16,
-                "trendingSorting": -0.004852320962415231,
+                "trendingSorting": 0.23594807027776274,
                 "updated": 1711878979000,
-                "users": 288
+                "users": 296
             },
             "metadata": {
                 "author": "Anixx",
@@ -812,7 +812,7 @@
         },
         "classic-theme-enable-with-extended-compatibility": {
             "details": {
-                "defaultSorting": 1611,
+                "defaultSorting": 1674,
                 "published": 1724346656000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -823,9 +823,9 @@
                     2
                 ],
                 "ratingUsers": 3,
-                "trendingSorting": -0.5307024778776712,
+                "trendingSorting": 0.11267659738889715,
                 "updated": 1725358029000,
-                "users": 179
+                "users": 186
             },
             "metadata": {
                 "author": "Roland Pihlakas",
@@ -842,7 +842,7 @@
         },
         "classic-theme-explorer-lite": {
             "details": {
-                "defaultSorting": 2100,
+                "defaultSorting": 2120,
                 "published": 1707344115000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -853,9 +853,9 @@
                     2
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.5781641968460494,
+                "trendingSorting": -0.362976823804698,
                 "updated": 1728198395000,
-                "users": 210
+                "users": 212
             },
             "metadata": {
                 "author": "Anixx",
@@ -871,7 +871,7 @@
         },
         "classic-theme-transparency-fix": {
             "details": {
-                "defaultSorting": 10190,
+                "defaultSorting": 10170,
                 "published": 1711437875000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -882,9 +882,9 @@
                     5
                 ],
                 "ratingUsers": 6,
-                "trendingSorting": -1.3156645446496382,
+                "trendingSorting": -1.0766331918773402,
                 "updated": 1711437875000,
-                "users": 1019
+                "users": 1017
             },
             "metadata": {
                 "author": "anixx",
@@ -900,7 +900,7 @@
         },
         "classic-uwp-fix": {
             "details": {
-                "defaultSorting": 5400,
+                "defaultSorting": 5418,
                 "published": 1706895197000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -911,9 +911,9 @@
                     4
                 ],
                 "ratingUsers": 5,
-                "trendingSorting": -0.46829299067909363,
+                "trendingSorting": -0.37136678599411943,
                 "updated": 1709191248000,
-                "users": 600
+                "users": 602
             },
             "metadata": {
                 "architecture": [
@@ -935,7 +935,7 @@
         },
         "clientedge-in-apps": {
             "details": {
-                "defaultSorting": 5560,
+                "defaultSorting": 5670,
                 "published": 1708969659000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -943,12 +943,12 @@
                     0,
                     0,
                     0,
-                    3
+                    4
                 ],
-                "ratingUsers": 3,
-                "trendingSorting": -1.186903109065873,
+                "ratingUsers": 4,
+                "trendingSorting": -0.5949104189184224,
                 "updated": 1720265473000,
-                "users": 556
+                "users": 567
             },
             "metadata": {
                 "author": "anixx",
@@ -963,20 +963,20 @@
         },
         "custom-desktop-watermark": {
             "details": {
-                "defaultSorting": 16227,
+                "defaultSorting": 16245,
                 "published": 1726697955000,
                 "rating": 9,
                 "ratingBreakdown": [
                     1,
                     2,
-                    3,
+                    2,
                     3,
                     39
                 ],
-                "ratingUsers": 48,
-                "trendingSorting": -1.2817198244052528,
+                "ratingUsers": 47,
+                "trendingSorting": -1.4617288407642668,
                 "updated": 1726723389000,
-                "users": 1803
+                "users": 1805
             },
             "metadata": {
                 "architecture": [
@@ -995,7 +995,7 @@
         },
         "custom-shutdown-dialog": {
             "details": {
-                "defaultSorting": 4960,
+                "defaultSorting": 4980,
                 "published": 1699159361000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1006,9 +1006,9 @@
                     8
                 ],
                 "ratingUsers": 9,
-                "trendingSorting": -0.17771004944030058,
+                "trendingSorting": -0.06883893686206338,
                 "updated": 1699159361000,
-                "users": 496
+                "users": 498
             },
             "metadata": {
                 "architecture": [
@@ -1026,7 +1026,7 @@
         },
         "desktop-watermark-tweaks": {
             "details": {
-                "defaultSorting": 4788,
+                "defaultSorting": 4806,
                 "published": 1714023231000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -1037,9 +1037,9 @@
                     8
                 ],
                 "ratingUsers": 10,
-                "trendingSorting": 0.2929681313900711,
+                "trendingSorting": 0.39929322229943087,
                 "updated": 1714023231000,
-                "users": 532
+                "users": 534
             },
             "metadata": {
                 "architecture": [
@@ -1057,20 +1057,20 @@
         },
         "disable-feedback-hub-hotkey": {
             "details": {
-                "defaultSorting": 39978,
+                "defaultSorting": 39879,
                 "published": 1677930361000,
                 "rating": 9,
                 "ratingBreakdown": [
                     6,
                     0,
-                    2,
+                    1,
                     3,
-                    61
+                    62
                 ],
                 "ratingUsers": 72,
-                "trendingSorting": 1.096757272703109,
+                "trendingSorting": 0.5234165689064358,
                 "updated": 1677930361000,
-                "users": 4442
+                "users": 4431
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -1085,7 +1085,7 @@
         },
         "disable-immersive-context-menus": {
             "details": {
-                "defaultSorting": 8829,
+                "defaultSorting": 8892,
                 "published": 1678030978000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -1096,9 +1096,9 @@
                     10
                 ],
                 "ratingUsers": 12,
-                "trendingSorting": -0.2888326759118722,
+                "trendingSorting": -0.06844549318160317,
                 "updated": 1678030978000,
-                "users": 981
+                "users": 988
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -1124,7 +1124,7 @@
                     3
                 ],
                 "ratingUsers": 3,
-                "trendingSorting": -0.6449177813056396,
+                "trendingSorting": -0.594481390279584,
                 "updated": 1677864781000,
                 "users": 184
             },
@@ -1141,7 +1141,7 @@
         },
         "disable-office-hotkeys": {
             "details": {
-                "defaultSorting": 10624,
+                "defaultSorting": 10656,
                 "published": 1677930544000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -1152,9 +1152,9 @@
                     18
                 ],
                 "ratingUsers": 24,
-                "trendingSorting": -0.40009572096575835,
+                "trendingSorting": -0.319217301561014,
                 "updated": 1677930544000,
-                "users": 1328
+                "users": 1332
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -1169,7 +1169,7 @@
         },
         "disable-rounded-corners": {
             "details": {
-                "defaultSorting": 86130,
+                "defaultSorting": 86157,
                 "published": 1702842224000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -1177,12 +1177,12 @@
                     4,
                     4,
                     7,
-                    140
+                    139
                 ],
-                "ratingUsers": 168,
-                "trendingSorting": -0.8806077557212798,
+                "ratingUsers": 167,
+                "trendingSorting": -1.093232785470318,
                 "updated": 1703085867000,
-                "users": 9570
+                "users": 9573
             },
             "metadata": {
                 "architecture": [
@@ -1202,7 +1202,7 @@
         },
         "dot-hide": {
             "details": {
-                "defaultSorting": 8040,
+                "defaultSorting": 8060,
                 "published": 1705055192000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1213,9 +1213,9 @@
                     21
                 ],
                 "ratingUsers": 22,
-                "trendingSorting": -0.6472518823748898,
+                "trendingSorting": -0.6647238508655361,
                 "updated": 1705055192000,
-                "users": 804
+                "users": 806
             },
             "metadata": {
                 "author": "Tomer Zait (realgam3)",
@@ -1243,7 +1243,7 @@
                     4
                 ],
                 "ratingUsers": 6,
-                "trendingSorting": -0.5023131499452517,
+                "trendingSorting": -0.26284606694627816,
                 "updated": 1703564688000,
                 "users": 455
             },
@@ -1264,7 +1264,7 @@
         },
         "dwm-unextend-frames": {
             "details": {
-                "defaultSorting": 10422,
+                "defaultSorting": 10368,
                 "published": 1700542256000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -1275,9 +1275,9 @@
                     4
                 ],
                 "ratingUsers": 5,
-                "trendingSorting": -0.06866845642964348,
+                "trendingSorting": -0.5354740771111213,
                 "updated": 1720203182000,
-                "users": 1158
+                "users": 1152
             },
             "metadata": {
                 "author": "aubymori",
@@ -1292,7 +1292,7 @@
         },
         "edge-window-tab-manager-block": {
             "details": {
-                "defaultSorting": 15610,
+                "defaultSorting": 15730,
                 "published": 1720468060000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1303,9 +1303,9 @@
                     21
                 ],
                 "ratingUsers": 22,
-                "trendingSorting": -0.6946560024733234,
+                "trendingSorting": -0.528844695003018,
                 "updated": 1720468060000,
-                "users": 1561
+                "users": 1573
             },
             "metadata": {
                 "author": "Roland Pihlakas",
@@ -1322,7 +1322,7 @@
         },
         "eradicate-immersive-menus": {
             "details": {
-                "defaultSorting": 28640,
+                "defaultSorting": 28600,
                 "published": 1699155263000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1333,9 +1333,9 @@
                     21
                 ],
                 "ratingUsers": 22,
-                "trendingSorting": -0.06776206686591514,
+                "trendingSorting": -0.172187611654333,
                 "updated": 1713243502000,
-                "users": 2864
+                "users": 2860
             },
             "metadata": {
                 "author": "aubymori",
@@ -1360,7 +1360,7 @@
         },
         "explorer-32px-icons": {
             "details": {
-                "defaultSorting": 6490,
+                "defaultSorting": 6510,
                 "published": 1699148737000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1371,9 +1371,9 @@
                     5
                 ],
                 "ratingUsers": 5,
-                "trendingSorting": -0.32715071148943103,
+                "trendingSorting": -0.5592690414736039,
                 "updated": 1699148737000,
-                "users": 649
+                "users": 651
             },
             "metadata": {
                 "author": "aubymori",
@@ -1388,7 +1388,7 @@
         },
         "explorer-frame-classic": {
             "details": {
-                "defaultSorting": 71870,
+                "defaultSorting": 72190,
                 "published": 1696691422000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1396,12 +1396,12 @@
                     1,
                     2,
                     8,
-                    161
+                    162
                 ],
-                "ratingUsers": 175,
-                "trendingSorting": -0.2639463489513061,
+                "ratingUsers": 176,
+                "trendingSorting": -0.0029173523607270665,
                 "updated": 1722276351000,
-                "users": 7187
+                "users": 7219
             },
             "metadata": {
                 "architecture": [
@@ -1422,7 +1422,7 @@
         },
         "explorer-name-windows": {
             "details": {
-                "defaultSorting": 6939,
+                "defaultSorting": 6957,
                 "published": 1712874444000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -1430,12 +1430,12 @@
                     1,
                     1,
                     0,
-                    14
+                    13
                 ],
-                "ratingUsers": 16,
-                "trendingSorting": -0.28001677268268804,
+                "ratingUsers": 15,
+                "trendingSorting": -0.02745299280816335,
                 "updated": 1712874444000,
-                "users": 771
+                "users": 773
             },
             "metadata": {
                 "author": "m417z",
@@ -1453,7 +1453,7 @@
         },
         "explorerframe-fixes-for-win11-22h2plus": {
             "details": {
-                "defaultSorting": 16980,
+                "defaultSorting": 17010,
                 "published": 1723726056000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1464,9 +1464,9 @@
                     21
                 ],
                 "ratingUsers": 24,
-                "trendingSorting": -0.4473794708728049,
+                "trendingSorting": -0.21872350840608343,
                 "updated": 1723726056000,
-                "users": 1698
+                "users": 1701
             },
             "metadata": {
                 "architecture": [
@@ -1485,7 +1485,7 @@
         },
         "extension-change-no-warning": {
             "details": {
-                "defaultSorting": 160140,
+                "defaultSorting": 160300,
                 "published": 1713878371000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1496,9 +1496,9 @@
                     195
                 ],
                 "ratingUsers": 206,
-                "trendingSorting": -1.5089857137348854,
+                "trendingSorting": -1.5856621685840868,
                 "updated": 1713878371000,
-                "users": 16014
+                "users": 16030
             },
             "metadata": {
                 "author": "m417z",
@@ -1515,20 +1515,20 @@
         },
         "fake-explorer-path": {
             "details": {
-                "defaultSorting": 3510,
+                "defaultSorting": 3152,
                 "published": 1725191708000,
-                "rating": 9,
+                "rating": 8,
                 "ratingBreakdown": [
                     1,
                     0,
                     0,
                     0,
-                    5
+                    4
                 ],
-                "ratingUsers": 6,
-                "trendingSorting": -0.6803289176317907,
+                "ratingUsers": 5,
+                "trendingSorting": -0.42604322674884637,
                 "updated": 1725195955000,
-                "users": 390
+                "users": 394
             },
             "metadata": {
                 "author": "Anixx",
@@ -1543,7 +1543,7 @@
         },
         "fake-high-contrast": {
             "details": {
-                "defaultSorting": 204,
+                "defaultSorting": 198,
                 "published": 1707753405000,
                 "rating": 6,
                 "ratingBreakdown": [
@@ -1556,7 +1556,7 @@
                 "ratingUsers": 2,
                 "trendingSorting": 0,
                 "updated": 1707753405000,
-                "users": 34
+                "users": 33
             },
             "metadata": {
                 "author": "Ingan121",
@@ -1576,7 +1576,7 @@
         },
         "fix-basic-caption-text": {
             "details": {
-                "defaultSorting": 15160,
+                "defaultSorting": 15168,
                 "published": 1700125078000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -1587,9 +1587,9 @@
                     10
                 ],
                 "ratingUsers": 14,
-                "trendingSorting": -0.6232677491603792,
+                "trendingSorting": -0.6506343329377472,
                 "updated": 1700125078000,
-                "users": 1895
+                "users": 1896
             },
             "metadata": {
                 "author": "aubymori",
@@ -1605,7 +1605,7 @@
         },
         "fix-darkmode-listviews": {
             "details": {
-                "defaultSorting": 52101,
+                "defaultSorting": 52110,
                 "published": 1697208051000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -1616,9 +1616,9 @@
                     48
                 ],
                 "ratingUsers": 55,
-                "trendingSorting": -1.2715649554041382,
+                "trendingSorting": -1.0394619624194847,
                 "updated": 1697208051000,
-                "users": 5789
+                "users": 5790
             },
             "metadata": {
                 "author": "Reabstraction",
@@ -1634,7 +1634,7 @@
         },
         "fix-qt-scrollbar-grippers": {
             "details": {
-                "defaultSorting": 660,
+                "defaultSorting": 640,
                 "published": 1722712367000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1647,7 +1647,7 @@
                 "ratingUsers": 2,
                 "trendingSorting": 0,
                 "updated": 1722712367000,
-                "users": 66
+                "users": 64
             },
             "metadata": {
                 "author": "kawapure",
@@ -1666,7 +1666,7 @@
         },
         "fix-strips": {
             "details": {
-                "defaultSorting": 261,
+                "defaultSorting": 270,
                 "published": 1726033105000,
                 "rating": 0,
                 "ratingBreakdown": [
@@ -1679,7 +1679,7 @@
                 "ratingUsers": 0,
                 "trendingSorting": 0,
                 "updated": 1726033105000,
-                "users": 29
+                "users": 30
             },
             "metadata": {
                 "author": "OliveIsTyping",
@@ -1737,7 +1737,7 @@
                     28
                 ],
                 "ratingUsers": 41,
-                "trendingSorting": -0.472409766276129,
+                "trendingSorting": -0.49164620530961706,
                 "updated": 1688844521000,
                 "users": 3298
             },
@@ -1757,7 +1757,7 @@
         },
         "hide-action-center-icon": {
             "details": {
-                "defaultSorting": 1300,
+                "defaultSorting": 1320,
                 "published": 1710579606000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1768,9 +1768,9 @@
                     2
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.4201015481512211,
+                "trendingSorting": -0.09947795591612407,
                 "updated": 1710579606000,
-                "users": 130
+                "users": 132
             },
             "metadata": {
                 "author": "anixx",
@@ -1785,7 +1785,7 @@
         },
         "hide-search-bar": {
             "details": {
-                "defaultSorting": 3836,
+                "defaultSorting": 3822,
                 "published": 1676481572000,
                 "rating": 7,
                 "ratingBreakdown": [
@@ -1796,9 +1796,9 @@
                     9
                 ],
                 "ratingUsers": 19,
-                "trendingSorting": 0.004392863802449035,
+                "trendingSorting": 0.11016135324828047,
                 "updated": 1677950123000,
-                "users": 548
+                "users": 546
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -1814,20 +1814,20 @@
         },
         "icon-resource-redirect": {
             "details": {
-                "defaultSorting": 792234,
+                "defaultSorting": 793593,
                 "published": 1713005692000,
                 "rating": 9,
                 "ratingBreakdown": [
                     23,
-                    22,
-                    34,
-                    79,
-                    749
+                    21,
+                    35,
+                    81,
+                    750
                 ],
-                "ratingUsers": 907,
-                "trendingSorting": -1.7062161426725677,
+                "ratingUsers": 910,
+                "trendingSorting": -1.4426695468790591,
                 "updated": 1724437282000,
-                "users": 88026
+                "users": 88177
             },
             "metadata": {
                 "author": "m417z",
@@ -1856,7 +1856,7 @@
                     8
                 ],
                 "ratingUsers": 8,
-                "trendingSorting": 0.052309422118222246,
+                "trendingSorting": 0.07868218785791731,
                 "updated": 1708280471000,
                 "users": 530
             },
@@ -1873,7 +1873,7 @@
         },
         "ignore-focus-loss": {
             "details": {
-                "defaultSorting": 13194,
+                "defaultSorting": 13221,
                 "published": 1673179779000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -1881,12 +1881,12 @@
                     0,
                     0,
                     1,
-                    23
+                    22
                 ],
-                "ratingUsers": 26,
-                "trendingSorting": -0.21922080983352954,
+                "ratingUsers": 25,
+                "trendingSorting": -0.4180038977532064,
                 "updated": 1673179779000,
-                "users": 1466
+                "users": 1469
             },
             "metadata": {
                 "author": "Vasher",
@@ -1899,7 +1899,7 @@
         },
         "isretailready-false": {
             "details": {
-                "defaultSorting": 174,
+                "defaultSorting": 162,
                 "published": 1718890611000,
                 "rating": 6,
                 "ratingBreakdown": [
@@ -1912,7 +1912,7 @@
                 "ratingUsers": 2,
                 "trendingSorting": 0,
                 "updated": 1718890611000,
-                "users": 29
+                "users": 27
             },
             "metadata": {
                 "author": "Jevil7452",
@@ -1927,7 +1927,7 @@
         },
         "legacy-alt-tab": {
             "details": {
-                "defaultSorting": 2768,
+                "defaultSorting": 2752,
                 "published": 1723297622000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -1938,9 +1938,9 @@
                     4
                 ],
                 "ratingUsers": 5,
-                "trendingSorting": -0.4118120916434506,
+                "trendingSorting": -0.37554108056760843,
                 "updated": 1723297622000,
-                "users": 346
+                "users": 344
             },
             "metadata": {
                 "author": "Anixx",
@@ -1955,7 +1955,7 @@
         },
         "legacy-file-copy": {
             "details": {
-                "defaultSorting": 50300,
+                "defaultSorting": 50180,
                 "published": 1675346734000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -1963,12 +1963,12 @@
                     0,
                     1,
                     0,
-                    33
+                    32
                 ],
-                "ratingUsers": 35,
-                "trendingSorting": -0.4253192920923382,
+                "ratingUsers": 34,
+                "trendingSorting": -0.652726396408181,
                 "updated": 1675346734000,
-                "users": 5030
+                "users": 5018
             },
             "metadata": {
                 "architecture": [
@@ -1987,7 +1987,7 @@
         },
         "legacy-search-bar": {
             "details": {
-                "defaultSorting": 4437,
+                "defaultSorting": 4392,
                 "published": 1700726411000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -1998,9 +1998,9 @@
                     4
                 ],
                 "ratingUsers": 6,
-                "trendingSorting": 0.6150703375463782,
+                "trendingSorting": 0.26875424487121924,
                 "updated": 1700726411000,
-                "users": 493
+                "users": 488
             },
             "metadata": {
                 "author": "aubymori",
@@ -2015,7 +2015,7 @@
         },
         "lines-in-mmc": {
             "details": {
-                "defaultSorting": 1250,
+                "defaultSorting": 1300,
                 "published": 1725108288000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2026,9 +2026,9 @@
                     2
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.9359372999842334,
+                "trendingSorting": -0.42585058043507484,
                 "updated": 1725108584000,
-                "users": 125
+                "users": 130
             },
             "metadata": {
                 "author": "anixx",
@@ -2072,7 +2072,7 @@
         },
         "lm-mediakey-explorer-fix": {
             "details": {
-                "defaultSorting": 5330,
+                "defaultSorting": 5340,
                 "published": 1664663103000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2083,9 +2083,9 @@
                     16
                 ],
                 "ratingUsers": 18,
-                "trendingSorting": -0.18816822199741776,
+                "trendingSorting": -0.20232724883084696,
                 "updated": 1728139542000,
-                "users": 533
+                "users": 534
             },
             "metadata": {
                 "author": "Mark Jansen",
@@ -2101,7 +2101,7 @@
         },
         "lm-ppee-wow64": {
             "details": {
-                "defaultSorting": 1200,
+                "defaultSorting": 1160,
                 "published": 1696362574000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2112,9 +2112,9 @@
                     4
                 ],
                 "ratingUsers": 4,
-                "trendingSorting": -0.28925185226066474,
+                "trendingSorting": -0.49509228091931407,
                 "updated": 1696852054000,
-                "users": 120
+                "users": 116
             },
             "metadata": {
                 "author": "Mark Jansen",
@@ -2131,7 +2131,7 @@
         },
         "lm-regedit-multi-instance": {
             "details": {
-                "defaultSorting": 3540,
+                "defaultSorting": 3490,
                 "published": 1686183999000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2142,9 +2142,9 @@
                     10
                 ],
                 "ratingUsers": 10,
-                "trendingSorting": -0.1321569138590786,
+                "trendingSorting": -0.46937207956115,
                 "updated": 1686183999000,
-                "users": 354
+                "users": 349
             },
             "metadata": {
                 "author": "Mark Jansen",
@@ -2189,7 +2189,7 @@
         },
         "lm-vs-solution-icon": {
             "details": {
-                "defaultSorting": 1390,
+                "defaultSorting": 1380,
                 "published": 1650743841000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2200,9 +2200,9 @@
                     9
                 ],
                 "ratingUsers": 9,
-                "trendingSorting": -0.5450645221472419,
+                "trendingSorting": -0.5515188057872134,
                 "updated": 1660152079000,
-                "users": 139
+                "users": 138
             },
             "metadata": {
                 "author": "Mark Jansen",
@@ -2219,7 +2219,7 @@
         },
         "logon-logoff-shutdown-sounds": {
             "details": {
-                "defaultSorting": 69966,
+                "defaultSorting": 69921,
                 "published": 1725792150000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -2227,12 +2227,12 @@
                     2,
                     2,
                     9,
-                    68
+                    72
                 ],
-                "ratingUsers": 84,
-                "trendingSorting": -1.020707126973621,
+                "ratingUsers": 88,
+                "trendingSorting": -1.3503273578063975,
                 "updated": 1726213801000,
-                "users": 7774
+                "users": 7769
             },
             "metadata": {
                 "author": "Toru the Red Fox",
@@ -2249,7 +2249,7 @@
         },
         "maintain-flux-colour-temperature": {
             "details": {
-                "defaultSorting": 770,
+                "defaultSorting": 760,
                 "published": 1720345866000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2262,7 +2262,7 @@
                 "ratingUsers": 1,
                 "trendingSorting": 0,
                 "updated": 1720345866000,
-                "users": 77
+                "users": 76
             },
             "metadata": {
                 "author": "Roland Pihlakas",
@@ -2279,7 +2279,7 @@
         },
         "modernize-folder-picker-dialog": {
             "details": {
-                "defaultSorting": 384550,
+                "defaultSorting": 385430,
                 "published": 1716835371000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2290,9 +2290,9 @@
                     340
                 ],
                 "ratingUsers": 375,
-                "trendingSorting": -1.2976433225074273,
+                "trendingSorting": -1.111304291288547,
                 "updated": 1716835371000,
-                "users": 38455
+                "users": 38543
             },
             "metadata": {
                 "author": "aubymori",
@@ -2308,7 +2308,7 @@
         },
         "more-space-in-language-indicator": {
             "details": {
-                "defaultSorting": 780,
+                "defaultSorting": 786,
                 "published": 1680351727000,
                 "rating": 6,
                 "ratingBreakdown": [
@@ -2319,9 +2319,9 @@
                     4
                 ],
                 "ratingUsers": 9,
-                "trendingSorting": -0.4201015481512211,
+                "trendingSorting": -0.2958302341792388,
                 "updated": 1680351727000,
-                "users": 130
+                "users": 131
             },
             "metadata": {
                 "author": "m417z",
@@ -2338,7 +2338,7 @@
         },
         "msg-box-font-fix": {
             "details": {
-                "defaultSorting": 22914,
+                "defaultSorting": 22941,
                 "published": 1693642476000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -2349,9 +2349,9 @@
                     23
                 ],
                 "ratingUsers": 27,
-                "trendingSorting": -0.3299819995050576,
+                "trendingSorting": -0.3430587319515119,
                 "updated": 1726520140000,
-                "users": 2546
+                "users": 2549
             },
             "metadata": {
                 "author": "aubymori",
@@ -2367,20 +2367,20 @@
         },
         "mspaint-dark": {
             "details": {
-                "defaultSorting": 37314,
+                "defaultSorting": 37296,
                 "published": 1675042345000,
                 "rating": 9,
                 "ratingBreakdown": [
                     3,
                     1,
-                    2,
+                    1,
                     0,
-                    30
+                    29
                 ],
-                "ratingUsers": 36,
-                "trendingSorting": -1.1929519782742135,
+                "ratingUsers": 34,
+                "trendingSorting": -1.449495032286905,
                 "updated": 1675107343000,
-                "users": 4146
+                "users": 4144
             },
             "metadata": {
                 "architecture": [
@@ -2401,7 +2401,7 @@
         },
         "no-flash-window": {
             "details": {
-                "defaultSorting": 7088,
+                "defaultSorting": 7112,
                 "published": 1702607629000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -2412,9 +2412,9 @@
                     10
                 ],
                 "ratingUsers": 15,
-                "trendingSorting": -0.6159794814098386,
+                "trendingSorting": -0.5094570381743249,
                 "updated": 1702607629000,
-                "users": 886
+                "users": 889
             },
             "metadata": {
                 "author": "m417z",
@@ -2431,7 +2431,7 @@
         },
         "no-focus-rectangle": {
             "details": {
-                "defaultSorting": 220320,
+                "defaultSorting": 220590,
                 "published": 1676392345000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2439,12 +2439,12 @@
                     2,
                     2,
                     12,
-                    219
+                    221
                 ],
-                "ratingUsers": 240,
-                "trendingSorting": -1.2565293290403519,
+                "ratingUsers": 242,
+                "trendingSorting": -1.076532140598547,
                 "updated": 1677162292000,
-                "users": 22032
+                "users": 22059
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -2460,7 +2460,7 @@
         },
         "no-hidden-cursor": {
             "details": {
-                "defaultSorting": 2048,
+                "defaultSorting": 2064,
                 "published": 1677399865000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -2471,9 +2471,9 @@
                     1
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": 0.4462336530756227,
+                "trendingSorting": 0.4349083450451802,
                 "updated": 1677399865000,
-                "users": 256
+                "users": 258
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -2485,7 +2485,7 @@
         },
         "no-run-icon": {
             "details": {
-                "defaultSorting": 5960,
+                "defaultSorting": 6010,
                 "published": 1699161562000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2496,9 +2496,9 @@
                     13
                 ],
                 "ratingUsers": 13,
-                "trendingSorting": -0.5799585169519255,
+                "trendingSorting": -0.5204602677378611,
                 "updated": 1699161562000,
-                "users": 596
+                "users": 601
             },
             "metadata": {
                 "author": "aubymori",
@@ -2513,7 +2513,7 @@
         },
         "no-taskbar-item-glow": {
             "details": {
-                "defaultSorting": 696,
+                "defaultSorting": 720,
                 "published": 1695580544000,
                 "rating": 6,
                 "ratingBreakdown": [
@@ -2524,9 +2524,9 @@
                     1
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.8184363871772321,
+                "trendingSorting": -0.4276491905678826,
                 "updated": 1695580544000,
-                "users": 116
+                "users": 120
             },
             "metadata": {
                 "architecture": [
@@ -2544,7 +2544,7 @@
         },
         "notepad-clientedge": {
             "details": {
-                "defaultSorting": 2304,
+                "defaultSorting": 2286,
                 "published": 1698645495000,
                 "rating": 0,
                 "ratingBreakdown": [
@@ -2555,9 +2555,9 @@
                     0
                 ],
                 "ratingUsers": 0,
-                "trendingSorting": -0.1464701095919091,
+                "trendingSorting": -0.4711073504204897,
                 "updated": 1698645495000,
-                "users": 256
+                "users": 254
             },
             "metadata": {
                 "author": "aubymori",
@@ -2572,7 +2572,7 @@
         },
         "notepad-dark-mode": {
             "details": {
-                "defaultSorting": 223010,
+                "defaultSorting": 223340,
                 "published": 1646604429000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2580,12 +2580,12 @@
                     2,
                     3,
                     10,
-                    182
+                    184
                 ],
-                "ratingUsers": 201,
-                "trendingSorting": -0.9194168181038277,
+                "ratingUsers": 203,
+                "trendingSorting": -0.8594714592144991,
                 "updated": 1646604429000,
-                "users": 22301
+                "users": 22334
             },
             "metadata": {
                 "author": "m417z",
@@ -2603,7 +2603,7 @@
         },
         "notepad-remove-launch-new-app-banner": {
             "details": {
-                "defaultSorting": 1220,
+                "defaultSorting": 1240,
                 "published": 1719859404000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2614,9 +2614,9 @@
                     2
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.22276508423939767,
+                "trendingSorting": -0.22871501460721277,
                 "updated": 1719859404000,
-                "users": 122
+                "users": 124
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -2633,7 +2633,7 @@
         },
         "notifications-placement": {
             "details": {
-                "defaultSorting": 181810,
+                "defaultSorting": 181930,
                 "published": 1725643905000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2641,12 +2641,12 @@
                     5,
                     6,
                     16,
-                    245
+                    248
                 ],
-                "ratingUsers": 275,
-                "trendingSorting": -1.032170327910376,
+                "ratingUsers": 278,
+                "trendingSorting": -1.0811716253620265,
                 "updated": 1725779296000,
-                "users": 18181
+                "users": 18193
             },
             "metadata": {
                 "architecture": [
@@ -2679,7 +2679,7 @@
                     6
                 ],
                 "ratingUsers": 6,
-                "trendingSorting": -0.05739862606676901,
+                "trendingSorting": -0.26855586248857666,
                 "updated": 1725818997000,
                 "users": 1719
             },
@@ -2700,7 +2700,7 @@
         },
         "pinned-items-double-click": {
             "details": {
-                "defaultSorting": 9420,
+                "defaultSorting": 9470,
                 "published": 1682167233000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2711,9 +2711,9 @@
                     48
                 ],
                 "ratingUsers": 53,
-                "trendingSorting": -0.21993326102953958,
+                "trendingSorting": 0.006433746316039861,
                 "updated": 1714856366000,
-                "users": 942
+                "users": 947
             },
             "metadata": {
                 "architecture": [
@@ -2734,7 +2734,7 @@
         },
         "regedit-auto-trim-whitespace-on-navigation-bar": {
             "details": {
-                "defaultSorting": 1400,
+                "defaultSorting": 1410,
                 "published": 1717097416000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2745,9 +2745,9 @@
                     6
                 ],
                 "ratingUsers": 6,
-                "trendingSorting": 0.22956141909844485,
+                "trendingSorting": 0.28864245935423655,
                 "updated": 1717097416000,
-                "users": 140
+                "users": 141
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -2763,7 +2763,7 @@
         },
         "regedit-disable-beep": {
             "details": {
-                "defaultSorting": 820,
+                "defaultSorting": 850,
                 "published": 1717144071000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2776,7 +2776,7 @@
                 "ratingUsers": 1,
                 "trendingSorting": 0,
                 "updated": 1717144071000,
-                "users": 82
+                "users": 85
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -2792,7 +2792,7 @@
         },
         "regedit-fix-copy-key-name": {
             "details": {
-                "defaultSorting": 1370,
+                "defaultSorting": 1390,
                 "published": 1717097524000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2803,9 +2803,9 @@
                     3
                 ],
                 "ratingUsers": 3,
-                "trendingSorting": -0.6720312523936413,
+                "trendingSorting": -0.6767497654950008,
                 "updated": 1717097524000,
-                "users": 137
+                "users": 139
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -2820,7 +2820,7 @@
         },
         "remove-command-bar": {
             "details": {
-                "defaultSorting": 3294,
+                "defaultSorting": 3312,
                 "published": 1713423953000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -2831,9 +2831,9 @@
                     6
                 ],
                 "ratingUsers": 7,
-                "trendingSorting": -0.8207609479004536,
+                "trendingSorting": -0.6963993881185668,
                 "updated": 1728231790000,
-                "users": 366
+                "users": 368
             },
             "metadata": {
                 "architecture": [
@@ -2851,7 +2851,7 @@
         },
         "remove-ms-store-open-with": {
             "details": {
-                "defaultSorting": 119970,
+                "defaultSorting": 120429,
                 "published": 1718733038000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -2859,12 +2859,12 @@
                     3,
                     4,
                     2,
-                    116
+                    119
                 ],
-                "ratingUsers": 132,
-                "trendingSorting": -0.4542310637222109,
+                "ratingUsers": 135,
+                "trendingSorting": -0.29753607220107253,
                 "updated": 1718733038000,
-                "users": 13330
+                "users": 13381
             },
             "metadata": {
                 "author": "aubymori",
@@ -2880,7 +2880,7 @@
         },
         "ribbon-caption-icon-fix": {
             "details": {
-                "defaultSorting": 3730,
+                "defaultSorting": 3660,
                 "published": 1700466353000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2891,9 +2891,9 @@
                     2
                 ],
                 "ratingUsers": 2,
-                "trendingSorting": -0.18481994478684557,
+                "trendingSorting": -0.42395091591091655,
                 "updated": 1722203317000,
-                "users": 373
+                "users": 366
             },
             "metadata": {
                 "author": "Taniko Yamamoto",
@@ -2910,7 +2910,7 @@
         },
         "shrink-address-bar-height": {
             "details": {
-                "defaultSorting": 10035,
+                "defaultSorting": 9963,
                 "published": 1677861723000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -2921,9 +2921,9 @@
                     22
                 ],
                 "ratingUsers": 25,
-                "trendingSorting": -0.4262945050241094,
+                "trendingSorting": -0.6440028767318215,
                 "updated": 1679051738000,
-                "users": 1115
+                "users": 1107
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -2938,7 +2938,7 @@
         },
         "sib-plusplus-tweaker": {
             "details": {
-                "defaultSorting": 2382,
+                "defaultSorting": 2328,
                 "published": 1719611831000,
                 "rating": 6,
                 "ratingBreakdown": [
@@ -2949,9 +2949,9 @@
                     3
                 ],
                 "ratingUsers": 7,
-                "trendingSorting": -0.2811998223718011,
+                "trendingSorting": -0.7805387225352161,
                 "updated": 1727647480000,
-                "users": 397
+                "users": 388
             },
             "metadata": {
                 "architecture": [
@@ -2970,7 +2970,7 @@
         },
         "slick-window-arrangement": {
             "details": {
-                "defaultSorting": 778860,
+                "defaultSorting": 780210,
                 "published": 1646604429000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -2978,12 +2978,12 @@
                     4,
                     16,
                     59,
-                    823
+                    818
                 ],
-                "ratingUsers": 910,
-                "trendingSorting": -1.1595173112540087,
+                "ratingUsers": 905,
+                "trendingSorting": -1.2651518227713527,
                 "updated": 1727762644000,
-                "users": 77886
+                "users": 78021
             },
             "featured": true,
             "metadata": {
@@ -3002,7 +3002,7 @@
         },
         "start-menu-all-apps": {
             "details": {
-                "defaultSorting": 48735,
+                "defaultSorting": 48573,
                 "published": 1647604671000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -3010,12 +3010,12 @@
                     2,
                     0,
                     2,
-                    50
+                    48
                 ],
-                "ratingUsers": 56,
-                "trendingSorting": -1.7052664937942763,
+                "ratingUsers": 54,
+                "trendingSorting": -1.8504020017511973,
                 "updated": 1699302173000,
-                "users": 5415
+                "users": 5397
             },
             "metadata": {
                 "architecture": [
@@ -3035,7 +3035,7 @@
         },
         "suppress-run-box-error-message": {
             "details": {
-                "defaultSorting": 427,
+                "defaultSorting": 441,
                 "published": 1716742333000,
                 "rating": 7,
                 "ratingBreakdown": [
@@ -3048,7 +3048,7 @@
                 "ratingUsers": 3,
                 "trendingSorting": 0,
                 "updated": 1716742333000,
-                "users": 61
+                "users": 63
             },
             "metadata": {
                 "author": "ItsProfessional",
@@ -3063,7 +3063,7 @@
         },
         "syslistview32-enabler": {
             "details": {
-                "defaultSorting": 2960,
+                "defaultSorting": 3016,
                 "published": 1706689199000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -3071,12 +3071,12 @@
                     1,
                     1,
                     2,
-                    6
+                    5
                 ],
-                "ratingUsers": 11,
-                "trendingSorting": 0.04762777913772678,
+                "ratingUsers": 10,
+                "trendingSorting": 0.26481100512319006,
                 "updated": 1707130904000,
-                "users": 370
+                "users": 377
             },
             "metadata": {
                 "author": "anixx",
@@ -3091,7 +3091,7 @@
         },
         "taskbar-autohide-better": {
             "details": {
-                "defaultSorting": 67878,
+                "defaultSorting": 68040,
                 "published": 1696232707000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -3099,12 +3099,12 @@
                     0,
                     5,
                     6,
-                    69
+                    70
                 ],
-                "ratingUsers": 85,
-                "trendingSorting": -0.9495239155043189,
+                "ratingUsers": 86,
+                "trendingSorting": -0.9499943417226732,
                 "updated": 1697199404000,
-                "users": 7542
+                "users": 7560
             },
             "metadata": {
                 "author": "Cirn09",
@@ -3121,20 +3121,20 @@
         },
         "taskbar-background-helper": {
             "details": {
-                "defaultSorting": 177957,
+                "defaultSorting": 178056,
                 "published": 1727557304000,
                 "rating": 9,
                 "ratingBreakdown": [
                     11,
                     2,
                     7,
-                    30,
-                    173
+                    29,
+                    174
                 ],
                 "ratingUsers": 223,
-                "trendingSorting": -2.5137893804059868,
+                "trendingSorting": -2.2172888251213956,
                 "updated": 1728064921000,
-                "users": 19773
+                "users": 19784
             },
             "metadata": {
                 "architecture": [
@@ -3155,20 +3155,20 @@
         },
         "taskbar-button-click": {
             "details": {
-                "defaultSorting": 657960,
+                "defaultSorting": 660510,
                 "published": 1646604429000,
                 "rating": 10,
                 "ratingBreakdown": [
                     10,
                     3,
                     5,
-                    22,
-                    600
+                    23,
+                    605
                 ],
-                "ratingUsers": 640,
-                "trendingSorting": -0.5412181241804426,
+                "ratingUsers": 646,
+                "trendingSorting": -0.30814153758890217,
                 "updated": 1714851700000,
-                "users": 65796
+                "users": 66051
             },
             "featured": true,
             "metadata": {
@@ -3190,7 +3190,7 @@
         },
         "taskbar-button-scroll": {
             "details": {
-                "defaultSorting": 30609,
+                "defaultSorting": 30672,
                 "published": 1682233932000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -3198,12 +3198,12 @@
                     0,
                     1,
                     13,
-                    66
+                    68
                 ],
-                "ratingUsers": 85,
-                "trendingSorting": -0.8234819940204388,
+                "ratingUsers": 87,
+                "trendingSorting": -0.8924286999746257,
                 "updated": 1714856027000,
-                "users": 3401
+                "users": 3408
             },
             "metadata": {
                 "architecture": [
@@ -3224,20 +3224,20 @@
         },
         "taskbar-clock-customization": {
             "details": {
-                "defaultSorting": 1285460,
+                "defaultSorting": 1289230,
                 "published": 1646604429000,
                 "rating": 10,
                 "ratingBreakdown": [
                     44,
-                    35,
-                    61,
-                    207,
-                    2172
+                    36,
+                    59,
+                    209,
+                    2188
                 ],
-                "ratingUsers": 2519,
-                "trendingSorting": -0.48135642380699545,
+                "ratingUsers": 2536,
+                "trendingSorting": -0.4475075980757179,
                 "updated": 1714850682000,
-                "users": 128546
+                "users": 128923
             },
             "featured": true,
             "metadata": {
@@ -3259,7 +3259,7 @@
         },
         "taskbar-disappearing-icon-fix-win11": {
             "details": {
-                "defaultSorting": 8940,
+                "defaultSorting": 8970,
                 "published": 1722243342000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -3270,9 +3270,9 @@
                     21
                 ],
                 "ratingUsers": 21,
-                "trendingSorting": -0.8948855293282963,
+                "trendingSorting": -0.6347512960246031,
                 "updated": 1722243342000,
-                "users": 894
+                "users": 897
             },
             "metadata": {
                 "architecture": [
@@ -3291,20 +3291,20 @@
         },
         "taskbar-empty-space-clicks": {
             "details": {
-                "defaultSorting": 96970,
+                "defaultSorting": 96990,
                 "published": 1704123810000,
                 "rating": 10,
                 "ratingBreakdown": [
-                    3,
+                    2,
                     3,
                     4,
                     18,
                     253
                 ],
-                "ratingUsers": 281,
-                "trendingSorting": -1.076258887855297,
+                "ratingUsers": 280,
+                "trendingSorting": -1.242398459191788,
                 "updated": 1727106989000,
-                "users": 9697
+                "users": 9699
             },
             "metadata": {
                 "author": "m1lhaus",
@@ -3320,20 +3320,20 @@
         },
         "taskbar-grouping": {
             "details": {
-                "defaultSorting": 320100,
+                "defaultSorting": 321050,
                 "published": 1646604429000,
                 "rating": 10,
                 "ratingBreakdown": [
                     10,
-                    11,
+                    10,
                     3,
                     26,
-                    546
+                    551
                 ],
-                "ratingUsers": 596,
-                "trendingSorting": -0.3735943955017432,
+                "ratingUsers": 600,
+                "trendingSorting": -0.1589546819273008,
                 "updated": 1723223911000,
-                "users": 32010
+                "users": 32105
             },
             "featured": true,
             "metadata": {
@@ -3355,20 +3355,20 @@
         },
         "taskbar-icon-size": {
             "details": {
-                "defaultSorting": 3024648,
+                "defaultSorting": 3031515,
                 "published": 1657984524000,
                 "rating": 9,
                 "ratingBreakdown": [
-                    101,
+                    99,
                     107,
                     132,
-                    312,
-                    4105
+                    315,
+                    4096
                 ],
-                "ratingUsers": 4757,
-                "trendingSorting": -1.9196329404106958,
+                "ratingUsers": 4749,
+                "trendingSorting": -1.6491926544236182,
                 "updated": 1724703161000,
-                "users": 336072
+                "users": 336835
             },
             "featured": true,
             "metadata": {
@@ -3390,20 +3390,20 @@
         },
         "taskbar-labels": {
             "details": {
-                "defaultSorting": 384140,
+                "defaultSorting": 384630,
                 "published": 1661149953000,
                 "rating": 10,
                 "ratingBreakdown": [
                     13,
-                    14,
+                    13,
                     17,
                     53,
-                    660
+                    663
                 ],
-                "ratingUsers": 757,
-                "trendingSorting": -0.6814664943060883,
+                "ratingUsers": 759,
+                "trendingSorting": -0.650326251187716,
                 "updated": 1727592655000,
-                "users": 38414
+                "users": 38463
             },
             "featured": true,
             "metadata": {
@@ -3425,7 +3425,7 @@
         },
         "taskbar-left-click-cycle": {
             "details": {
-                "defaultSorting": 40760,
+                "defaultSorting": 40880,
                 "published": 1726228929000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -3433,12 +3433,12 @@
                     0,
                     0,
                     6,
-                    116
+                    115
                 ],
-                "ratingUsers": 122,
-                "trendingSorting": -0.9144921794752153,
+                "ratingUsers": 121,
+                "trendingSorting": -0.8518485665280366,
                 "updated": 1726228929000,
-                "users": 4076
+                "users": 4088
             },
             "metadata": {
                 "architecture": [
@@ -3459,20 +3459,20 @@
         },
         "taskbar-notification-icon-spacing": {
             "details": {
-                "defaultSorting": 501780,
+                "defaultSorting": 502570,
                 "published": 1706376839000,
                 "rating": 10,
                 "ratingBreakdown": [
                     15,
-                    16,
-                    16,
-                    45,
-                    740
+                    15,
+                    15,
+                    46,
+                    744
                 ],
-                "ratingUsers": 832,
-                "trendingSorting": -0.3783992306554418,
+                "ratingUsers": 835,
+                "trendingSorting": -0.4485055636246598,
                 "updated": 1714853687000,
-                "users": 50178
+                "users": 50257
             },
             "featured": true,
             "metadata": {
@@ -3494,7 +3494,7 @@
         },
         "taskbar-notification-icons-show-all": {
             "details": {
-                "defaultSorting": 95370,
+                "defaultSorting": 95330,
                 "published": 1724956331000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -3502,12 +3502,12 @@
                     2,
                     3,
                     3,
-                    138
+                    140
                 ],
-                "ratingUsers": 148,
-                "trendingSorting": -0.3832390324387385,
+                "ratingUsers": 150,
+                "trendingSorting": -1.2286421660873277,
                 "updated": 1724956331000,
-                "users": 9537
+                "users": 9533
             },
             "metadata": {
                 "architecture": [
@@ -3527,20 +3527,20 @@
         },
         "taskbar-on-top": {
             "details": {
-                "defaultSorting": 200277,
+                "defaultSorting": 200169,
                 "published": 1728056002000,
                 "rating": 9,
                 "ratingBreakdown": [
                     20,
-                    22,
-                    29,
+                    23,
+                    28,
                     48,
-                    564
+                    567
                 ],
-                "ratingUsers": 683,
-                "trendingSorting": -2.297337884428928,
+                "ratingUsers": 686,
+                "trendingSorting": -2.391271553719065,
                 "updated": 1728138088000,
-                "users": 22253
+                "users": 22241
             },
             "featured": true,
             "metadata": {
@@ -3562,7 +3562,7 @@
         },
         "taskbar-scroll-actions": {
             "details": {
-                "defaultSorting": 18860,
+                "defaultSorting": 18820,
                 "published": 1693239523000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -3573,9 +3573,9 @@
                     57
                 ],
                 "ratingUsers": 67,
-                "trendingSorting": -0.666313252569392,
+                "trendingSorting": -0.9330580035037286,
                 "updated": 1713981885000,
-                "users": 1886
+                "users": 1882
             },
             "metadata": {
                 "author": "m417z",
@@ -3593,20 +3593,20 @@
         },
         "taskbar-start-button-position": {
             "details": {
-                "defaultSorting": 191040,
+                "defaultSorting": 191540,
                 "published": 1724520144000,
                 "rating": 10,
                 "ratingBreakdown": [
                     7,
-                    5,
+                    6,
                     5,
                     20,
-                    304
+                    305
                 ],
-                "ratingUsers": 341,
-                "trendingSorting": -1.295227316977723,
+                "ratingUsers": 343,
+                "trendingSorting": -1.1459255247659215,
                 "updated": 1727721442000,
-                "users": 19104
+                "users": 19154
             },
             "metadata": {
                 "architecture": [
@@ -3629,7 +3629,7 @@
         },
         "taskbar-thumbnail-reorder": {
             "details": {
-                "defaultSorting": 274580,
+                "defaultSorting": 275250,
                 "published": 1657401939000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -3637,12 +3637,12 @@
                     4,
                     5,
                     23,
-                    464
+                    469
                 ],
-                "ratingUsers": 504,
-                "trendingSorting": -0.2813968830308187,
+                "ratingUsers": 509,
+                "trendingSorting": -0.3306896826963335,
                 "updated": 1723320938000,
-                "users": 27458
+                "users": 27525
             },
             "featured": true,
             "metadata": {
@@ -3664,7 +3664,7 @@
         },
         "taskbar-thumbnails": {
             "details": {
-                "defaultSorting": 117980,
+                "defaultSorting": 118480,
                 "published": 1728339473000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -3675,9 +3675,9 @@
                     219
                 ],
                 "ratingUsers": 233,
-                "trendingSorting": -0.2586298134018472,
+                "trendingSorting": -0.057093216773341816,
                 "updated": 1728339473000,
-                "users": 11798
+                "users": 11848
             },
             "metadata": {
                 "architecture": [
@@ -3698,20 +3698,20 @@
         },
         "taskbar-vertical": {
             "details": {
-                "defaultSorting": 151938,
+                "defaultSorting": 151812,
                 "published": 1718190574000,
                 "rating": 9,
                 "ratingBreakdown": [
-                    38,
-                    14,
+                    39,
+                    15,
                     17,
                     73,
                     659
                 ],
-                "ratingUsers": 801,
-                "trendingSorting": -1.5316515320388375,
+                "ratingUsers": 803,
+                "trendingSorting": -1.8325657533284792,
                 "updated": 1728084320000,
-                "users": 16882
+                "users": 16868
             },
             "featured": true,
             "metadata": {
@@ -3737,20 +3737,20 @@
         },
         "taskbar-volume-control": {
             "details": {
-                "defaultSorting": 1873300,
+                "defaultSorting": 1879470,
                 "published": 1652940665000,
                 "rating": 10,
                 "ratingBreakdown": [
-                    45,
+                    46,
                     18,
                     25,
-                    109,
-                    1734
+                    107,
+                    1741
                 ],
-                "ratingUsers": 1931,
-                "trendingSorting": -0.14295301074786498,
+                "ratingUsers": 1937,
+                "trendingSorting": 0.07347916295934048,
                 "updated": 1716744702000,
-                "users": 187330
+                "users": 187947
             },
             "featured": true,
             "metadata": {
@@ -3769,7 +3769,7 @@
         },
         "taskbar-wheel-cycle": {
             "details": {
-                "defaultSorting": 54120,
+                "defaultSorting": 54090,
                 "published": 1682527457000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -3777,12 +3777,12 @@
                     0,
                     1,
                     8,
-                    112
+                    111
                 ],
-                "ratingUsers": 122,
-                "trendingSorting": -0.726907108230057,
+                "ratingUsers": 121,
+                "trendingSorting": -0.9610950137433879,
                 "updated": 1725906723000,
-                "users": 5412
+                "users": 5409
             },
             "metadata": {
                 "architecture": [
@@ -3803,7 +3803,7 @@
         },
         "text-replace": {
             "details": {
-                "defaultSorting": 7884,
+                "defaultSorting": 7911,
                 "published": 1646604429000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -3814,9 +3814,9 @@
                     9
                 ],
                 "ratingUsers": 11,
-                "trendingSorting": 0.4710615996888428,
+                "trendingSorting": 0.3860778788727111,
                 "updated": 1646604429000,
-                "users": 876
+                "users": 879
             },
             "metadata": {
                 "author": "m417z",
@@ -3834,7 +3834,7 @@
         },
         "themed-regedit-listview": {
             "details": {
-                "defaultSorting": 19880,
+                "defaultSorting": 20040,
                 "published": 1695597864000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -3845,9 +3845,9 @@
                     38
                 ],
                 "ratingUsers": 39,
-                "trendingSorting": -0.8424976869489498,
+                "trendingSorting": -0.4465876908580886,
                 "updated": 1695597864000,
-                "users": 1988
+                "users": 2004
             },
             "metadata": {
                 "author": "aubymori",
@@ -3863,7 +3863,7 @@
         },
         "timer-resolution-control": {
             "details": {
-                "defaultSorting": 6420,
+                "defaultSorting": 6450,
                 "published": 1646604429000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -3871,12 +3871,12 @@
                     0,
                     0,
                     0,
-                    15
+                    14
                 ],
-                "ratingUsers": 15,
-                "trendingSorting": -1.0088654759075382,
+                "ratingUsers": 14,
+                "trendingSorting": -0.8101478445490057,
                 "updated": 1646604429000,
-                "users": 642
+                "users": 645
             },
             "metadata": {
                 "author": "m417z",
@@ -3893,7 +3893,7 @@
         },
         "transparent-screensaver-fix": {
             "details": {
-                "defaultSorting": 12411,
+                "defaultSorting": 12267,
                 "published": 1723929138000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -3901,12 +3901,12 @@
                     0,
                     0,
                     0,
-                    21
+                    22
                 ],
-                "ratingUsers": 23,
-                "trendingSorting": -0.15023203995278187,
+                "ratingUsers": 24,
+                "trendingSorting": -0.7608998366292675,
                 "updated": 1723929138000,
-                "users": 1379
+                "users": 1363
             },
             "metadata": {
                 "architecture": [
@@ -3924,7 +3924,7 @@
         },
         "uifile-override": {
             "details": {
-                "defaultSorting": 32157,
+                "defaultSorting": 32184,
                 "published": 1720335390000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -3935,9 +3935,9 @@
                     14
                 ],
                 "ratingUsers": 17,
-                "trendingSorting": 0.13784591666133336,
+                "trendingSorting": 0.21241602286890768,
                 "updated": 1725695515000,
-                "users": 3573
+                "users": 3576
             },
             "metadata": {
                 "author": "xalejandro",
@@ -3964,7 +3964,7 @@
                     1
                 ],
                 "ratingUsers": 1,
-                "trendingSorting": 0.03233770407596185,
+                "trendingSorting": 0.02641087329792097,
                 "updated": 1700814558000,
                 "users": 140
             },
@@ -3981,20 +3981,20 @@
         },
         "uwp-clean": {
             "details": {
-                "defaultSorting": 1200,
+                "defaultSorting": 1236,
                 "published": 1714023124000,
                 "rating": 6,
                 "ratingBreakdown": [
                     5,
-                    1,
+                    2,
                     0,
                     0,
                     5
                 ],
-                "ratingUsers": 11,
-                "trendingSorting": -0.581417855515575,
+                "ratingUsers": 12,
+                "trendingSorting": 0.15379181895276942,
                 "updated": 1714023124000,
-                "users": 200
+                "users": 206
             },
             "metadata": {
                 "author": "Alcatel",
@@ -4014,7 +4014,7 @@
         },
         "uxtheme-hook": {
             "details": {
-                "defaultSorting": 357102,
+                "defaultSorting": 357183,
                 "published": 1720341593000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -4022,12 +4022,12 @@
                     5,
                     13,
                     18,
-                    171
+                    176
                 ],
-                "ratingUsers": 220,
-                "trendingSorting": -2.052163862505297,
+                "ratingUsers": 225,
+                "trendingSorting": -2.0703809976250787,
                 "updated": 1720422047000,
-                "users": 39678
+                "users": 39687
             },
             "metadata": {
                 "author": "rounk-ctrl",
@@ -4047,7 +4047,7 @@
         },
         "virtual-desktop-taskbar-order": {
             "details": {
-                "defaultSorting": 21960,
+                "defaultSorting": 21843,
                 "published": 1677867923000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -4055,12 +4055,12 @@
                     0,
                     1,
                     4,
-                    62
+                    61
                 ],
-                "ratingUsers": 73,
-                "trendingSorting": 0.17147901027005305,
+                "ratingUsers": 72,
+                "trendingSorting": -0.4991706514798189,
                 "updated": 1725909793000,
-                "users": 2440
+                "users": 2427
             },
             "metadata": {
                 "architecture": [
@@ -4081,7 +4081,7 @@
         },
         "visual-studio-anti-rich-header": {
             "details": {
-                "defaultSorting": 360,
+                "defaultSorting": 368,
                 "published": 1646604429000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -4094,7 +4094,7 @@
                 "ratingUsers": 1,
                 "trendingSorting": 0,
                 "updated": 1660853592000,
-                "users": 45
+                "users": 46
             },
             "metadata": {
                 "author": "m417z",
@@ -4111,7 +4111,7 @@
         },
         "vmware-disable-upgrade-dialog": {
             "details": {
-                "defaultSorting": 360,
+                "defaultSorting": 370,
                 "published": 1703322554000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -4124,7 +4124,7 @@
                 "ratingUsers": 1,
                 "trendingSorting": 0,
                 "updated": 1703322554000,
-                "users": 36
+                "users": 37
             },
             "metadata": {
                 "architecture": [
@@ -4144,7 +4144,7 @@
         },
         "vscode-tweaker": {
             "details": {
-                "defaultSorting": 833,
+                "defaultSorting": 798,
                 "published": 1646604429000,
                 "rating": 7,
                 "ratingBreakdown": [
@@ -4155,9 +4155,9 @@
                     2
                 ],
                 "ratingUsers": 4,
-                "trendingSorting": -0.4224371099178965,
+                "trendingSorting": -0.8911867180187572,
                 "updated": 1659090573000,
-                "users": 119
+                "users": 114
             },
             "metadata": {
                 "author": "m417z",
@@ -4175,7 +4175,7 @@
         },
         "w11-dwm-fix": {
             "details": {
-                "defaultSorting": 48768,
+                "defaultSorting": 48752,
                 "published": 1707592711000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -4183,12 +4183,12 @@
                     4,
                     4,
                     4,
-                    38
+                    39
                 ],
-                "ratingUsers": 62,
-                "trendingSorting": -0.5901767168145075,
+                "ratingUsers": 63,
+                "trendingSorting": -0.8980250186941656,
                 "updated": 1707592711000,
-                "users": 6096
+                "users": 6094
             },
             "metadata": {
                 "architecture": [
@@ -4208,7 +4208,7 @@
         },
         "win10-taskbar-on-win11": {
             "details": {
-                "defaultSorting": 13839,
+                "defaultSorting": 13783,
                 "published": 1723291741000,
                 "rating": 7,
                 "ratingBreakdown": [
@@ -4216,12 +4216,12 @@
                     1,
                     1,
                     3,
-                    31
+                    29
                 ],
-                "ratingUsers": 53,
-                "trendingSorting": -0.9484056111887291,
+                "ratingUsers": 51,
+                "trendingSorting": -1.1247012983534244,
                 "updated": 1726745627000,
-                "users": 1977
+                "users": 1969
             },
             "metadata": {
                 "author": "Anixx",
@@ -4247,7 +4247,7 @@
                     13
                 ],
                 "ratingUsers": 22,
-                "trendingSorting": -0.45857478182510714,
+                "trendingSorting": -0.4247459356902189,
                 "updated": 1725446830000,
                 "users": 377
             },
@@ -4268,7 +4268,7 @@
         },
         "win32-tray-clock-experience": {
             "details": {
-                "defaultSorting": 8640,
+                "defaultSorting": 8586,
                 "published": 1703494264000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -4279,9 +4279,9 @@
                     9
                 ],
                 "ratingUsers": 12,
-                "trendingSorting": -0.22392273398820983,
+                "trendingSorting": -0.45512056505839654,
                 "updated": 1703494264000,
-                "users": 960
+                "users": 954
             },
             "metadata": {
                 "architecture": [
@@ -4300,7 +4300,7 @@
         },
         "win7-alttab-loader": {
             "details": {
-                "defaultSorting": 14310,
+                "defaultSorting": 14290,
                 "published": 1690590362000,
                 "rating": 10,
                 "ratingBreakdown": [
@@ -4308,12 +4308,12 @@
                     1,
                     0,
                     0,
-                    17
+                    18
                 ],
-                "ratingUsers": 18,
-                "trendingSorting": -0.26279188366330364,
+                "ratingUsers": 19,
+                "trendingSorting": -0.6128991176075993,
                 "updated": 1724657922000,
-                "users": 1431
+                "users": 1429
             },
             "metadata": {
                 "architecture": [
@@ -4332,7 +4332,7 @@
         },
         "win7-command-bar": {
             "details": {
-                "defaultSorting": 17080,
+                "defaultSorting": 17016,
                 "published": 1677843666000,
                 "rating": 8,
                 "ratingBreakdown": [
@@ -4340,12 +4340,12 @@
                     0,
                     1,
                     2,
-                    11
+                    10
                 ],
-                "ratingUsers": 18,
-                "trendingSorting": -0.7433167027643298,
+                "ratingUsers": 17,
+                "trendingSorting": -0.5039372288306767,
                 "updated": 1677843666000,
-                "users": 2135
+                "users": 2127
             },
             "metadata": {
                 "architecture": [
@@ -4395,12 +4395,12 @@
                 "ratingBreakdown": [
                     6,
                     1,
-                    0,
+                    1,
                     2,
-                    22
+                    21
                 ],
                 "ratingUsers": 31,
-                "trendingSorting": -0.5156446361842275,
+                "trendingSorting": -0.5844520496232113,
                 "updated": 1719436894000,
                 "users": 3403
             },
@@ -4421,20 +4421,20 @@
         },
         "windows-11-notification-center-styler": {
             "details": {
-                "defaultSorting": 5941638,
+                "defaultSorting": 5965749,
                 "published": 1715436273000,
                 "rating": 9,
                 "ratingBreakdown": [
-                    107,
-                    98,
-                    186,
-                    451,
-                    4782
+                    110,
+                    99,
+                    183,
+                    456,
+                    4800
                 ],
-                "ratingUsers": 5624,
-                "trendingSorting": -0.2916542257548479,
+                "ratingUsers": 5648,
+                "trendingSorting": 0.07027696676227975,
                 "updated": 1727879659000,
-                "users": 660182
+                "users": 662861
             },
             "metadata": {
                 "architecture": [
@@ -4456,20 +4456,20 @@
         },
         "windows-11-start-menu-styler": {
             "details": {
-                "defaultSorting": 9640467,
+                "defaultSorting": 9672093,
                 "published": 1703013948000,
                 "rating": 9,
                 "ratingBreakdown": [
-                    372,
-                    273,
-                    377,
-                    922,
-                    10424
+                    370,
+                    271,
+                    373,
+                    920,
+                    10465
                 ],
-                "ratingUsers": 12368,
-                "trendingSorting": -0.22427303046346347,
+                "ratingUsers": 12399,
+                "trendingSorting": -0.06671037920366825,
                 "updated": 1722190006000,
-                "users": 1071163
+                "users": 1074677
             },
             "featured": true,
             "metadata": {
@@ -4491,20 +4491,20 @@
         },
         "windows-11-taskbar-styler": {
             "details": {
-                "defaultSorting": 10778796,
+                "defaultSorting": 10812132,
                 "published": 1684509250000,
                 "rating": 9,
                 "ratingBreakdown": [
-                    670,
-                    487,
-                    656,
-                    1519,
-                    17448
+                    681,
+                    485,
+                    660,
+                    1526,
+                    17498
                 ],
-                "ratingUsers": 20780,
-                "trendingSorting": -0.2573492559707683,
+                "ratingUsers": 20850,
+                "trendingSorting": -0.1788514170015541,
                 "updated": 1722155241000,
-                "users": 1197644
+                "users": 1201348
             },
             "featured": true,
             "metadata": {
@@ -4526,7 +4526,7 @@
         },
         "windows-7-clock-spacing": {
             "details": {
-                "defaultSorting": 14760,
+                "defaultSorting": 14670,
                 "published": 1703050709000,
                 "rating": 9,
                 "ratingBreakdown": [
@@ -4537,9 +4537,9 @@
                     6
                 ],
                 "ratingUsers": 8,
-                "trendingSorting": -1.047015307604675,
+                "trendingSorting": -1.4427014996943583,
                 "updated": 1703050709000,
-                "users": 1640
+                "users": 1630
             },
             "metadata": {
                 "architecture": [
